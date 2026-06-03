@@ -1,6 +1,6 @@
 # 🖥️ TechAssist — AI-Powered IT Helpdesk Chatbot
 
-> **Built by Suwasthika Sri** · GenAI Project · 2025
+> **Built by Suwasthika Sri** · GenAI Project · 2026
 
 ---
 
@@ -189,14 +189,4 @@ Gemini returns 7 typed insights:
 | Sentence Transformers | Runs locally — no API cost |
 | Streamlit Community Cloud | Free hosting |
 
----
 
-## 📧 Support
-
-IT Helpdesk: itsupport@techcorp.com | Ext. 1234
-
-Self-Service Portal: https://portal.techcorp.com
-
----
-
-*TechAssist · AI-Powered IT Helpdesk · Built by Suwasthika Sri · Google Gemini + Pinecone + Streamlit · 2025*
